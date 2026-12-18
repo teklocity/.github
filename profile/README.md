@@ -28,11 +28,25 @@ Our approach centers on:
 
 Archy's longer-term direction also includes helping reconstruct architectural intent from existing software systems.
 
+## Engineering projects
+
+### [Visual Reports](https://github.com/teklocity/VisualReports) — embeddable .NET reporting
+
+A modernized **.NET 10 reporting engine**, developed from an earlier VB6/.NET reporting product. The project includes Windows Forms and Avalonia design and preview experiences, with support for PDF and image output.
+
+Visual Reports demonstrates how established software capabilities can be preserved while modernizing the technology stack, improving test coverage, and establishing reproducible release engineering. **Version 1.0.0 is undergoing release closure**; public source availability should not be confused with completion of the formal release process.
+
+### [EDIParser](https://github.com/gallagherg/ediparser) — interoperability and legacy modernization
+
+An **open-source C#/.NET 8 library** for ANSI X12, HL7, and UN/EDIFACT messages, modernized from a VB.NET implementation with attention to compatibility, automated testing, and developer documentation.
+
+EDIParser currently resides under the personal `gallagherg` GitHub account; it is linked here as a related engineering project.
+
 ## Open source and reference implementations
 
-Archy itself is **proprietary**. TEKlocity also intends to publish selected **Blueprints, technical examples, and reference implementations** as open source, where appropriate.
+**Archy remains proprietary TEKlocity intellectual property.** TEKlocity shares selected engineering projects publicly and plans to publish additional **Blueprints, technical examples, and reference implementations** when they are ready. Each repository's license governs how its code may be used or redistributed.
 
-These projects will demonstrate engineering practices such as architecture governance, integration, modernization, testing, and AI-assisted development. Repositories will be shared here as they become ready for public use.
+Our public projects demonstrate architecture-led modernization, interoperability, testing, and engineering discipline—not access to Archy's proprietary source code.
 
 ## Our engineering perspective
 
@@ -46,4 +60,3 @@ We favor explicit decisions over implicit assumptions, reproducible results over
 - **Led by:** [Gary Gallagher](https://github.com/gallagherg)
 
 *TEKlocity is building in the open where it can, while protecting the proprietary technology behind Archy.*
-
